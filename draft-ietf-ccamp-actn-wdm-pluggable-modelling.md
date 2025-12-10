@@ -3,7 +3,7 @@ title: "Data Modelling and Gap Analysis of Optical Pluggables in Packet Over Opt
 abbrev: "Modelling Optical Pluggables"
 category: info
 
-docname: draft-ietf-ccamp-actn-wdm-pluggable-modelling-oo
+docname: draft-ietf-ccamp-actn-wdm-pluggable-modelling-00
 submissiontype: IETF  # also: "independent", "editorial", "IAB", or "IRTF"
 number:
 date:
@@ -20,10 +20,8 @@ venue:
   type: "Working Group"
   mail: "ccamp@ietf.org"
   arch: "https://mailarchive.ietf.org/arch/browse/ccamp/"
-  github: "italobusi/actn-wdm-pluggable-modelling"
-  latest: "https://italobusi.github.io/actn-wdm-pluggable-modelling/draft-rokui-ccamp-actn-wdm-pluggable-modelling.html"
-
-https://github.com/reza-github/actn-wdm-pluggable-modelling/tree/pluggable-WG-doc-00
+  github: "reza-github/repo-draft-ietf-ccamp-actn-wdm-pluggable-modelling"
+  latest: "https://github.com/reza-github/repo-draft-ietf-ccamp-actn-wdm-pluggable-modelling/blob/main/draft-ietf-ccamp-actn-wdm-pluggable-modelling.txt"
 
 author:
   -
